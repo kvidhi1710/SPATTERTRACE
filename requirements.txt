@@ -1,0 +1,6 @@
+streamlit
+streamlit-image-coordinates
+pillow
+numpy
+scipy
+plotly
