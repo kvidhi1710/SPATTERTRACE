@@ -117,13 +117,13 @@ def scene(result, px):
 
 def main():
     st.set_page_config(page_title="SpatterTrace", page_icon="🩸", layout="wide")
-    st.markdown("""<style>
+    st.html("""<style>
     .tape{background:repeating-linear-gradient(45deg,#ffd60a 0 22px,#111 22px 44px);height:16px}
     .hero{background:linear-gradient(120deg,#14080a,#4a0d14);padding:28px 32px;color:#fff}
     .hero h1{font-family:Georgia,serif;font-size:3rem;margin:0;color:#fff}
     .stTabs [data-baseweb=tab]{font-weight:700}
     </style><div class=tape></div><div class=hero><h1>SpatterTrace</h1>
-    Read the stain. Show the reasoning. Protect the record.</div><div class=tape></div>""", unsafe_allow_html=True)
+    Read the stain. Show the reasoning. Protect the record.</div><div class=tape></div>""")
 
     a, b = st.columns(2)
     case, examiner = a.text_input("Case ID"), b.text_input("Examiner")
